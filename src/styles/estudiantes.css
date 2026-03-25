@@ -1,0 +1,59 @@
+/* Estilos para la tabla de Estudiantes */
+
+.table-responsive {
+	width: 100%;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+	border-radius: 8px;
+}
+
+.table {
+	width: 100%;
+	border-collapse: collapse;
+	background: #ffffff;
+	color: #0f172a;
+	font-size: 0.95rem;
+}
+
+.table th,
+.table td {
+	padding: 0.65rem 0.9rem;
+	border: 1px solid #e6eef6;
+	vertical-align: middle;
+}
+
+.table thead th {
+	background: linear-gradient(180deg, #f8fafc, #f1f5f9);
+	color: #0b3a66;
+	font-weight: 600;
+	text-align: left;
+}
+
+.table tbody tr:nth-child(even) {
+	background: #fbfdff;
+}
+
+.table tbody tr:hover {
+	background: #eef6ff;
+}
+
+.table td:first-child,
+.table th:first-child {
+	width: 56px;
+	text-align: center;
+}
+
+.table .username {
+	color: #0366d6;
+	font-weight: 500;
+}
+
+/* pequeñas mejoras responsivas */
+@media (max-width: 640px) {
+	.table th,
+	.table td {
+		padding: 0.5rem 0.6rem;
+		font-size: 0.9rem;
+	}
+}
+
